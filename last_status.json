@@ -120,7 +120,6 @@
     "2026-05-19_morning"
   ],
   "sent_time_signals_v2": [
-    "2026-08-08_morning",
     "2026-08-09_morning",
     "2026-08-11_morning",
     "2026-08-13_morning",
@@ -149,6 +148,7 @@
     "2026-11-08_evening",
     "2026-11-21_evening",
     "2026-11-22_morning",
-    "2026-12-10_morning"
+    "2026-12-10_morning",
+    "2026-12-16_morning"
   ]
 }
