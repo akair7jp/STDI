@@ -1,77 +1,33 @@
 {
-  "東海道本線(熱海〜豊橋)": {
-    "status": "平常",
-    "section": "全線",
-    "reason": "",
-    "resume": ""
-  },
-  "身延線(富士〜西富士宮)": {
-    "status": "平常",
-    "section": "全線",
-    "reason": "",
-    "resume": ""
-  },
-  "御殿場線(沼津〜国府津)": {
-    "status": "平常",
-    "section": "全線",
-    "reason": "",
-    "resume": ""
-  },
-  "静岡鉄道": {
-    "status": "平常",
-    "section": "全線",
-    "reason": "",
-    "resume": ""
-  },
-  "駿豆線": {
-    "status": "平常",
-    "section": "全線",
-    "reason": "",
-    "resume": ""
-  },
-  "伊東線": {
-    "status": "平常",
-    "section": "全線",
-    "reason": "",
-    "resume": ""
-  },
+  "state_version": 2,
   "initialized": true,
   "lines": {
     "東海道本線": {
       "line": "東海道本線",
       "section": "熱海〜豊橋",
-      "source": "JR東海",
+      "source": "Yahoo!路線情報",
       "status": "平常運転",
       "reason": "",
       "resume_time": "",
-      "raw_text": "平常運転"
+      "raw_text": "東海道本線[熱海～豊橋] 平常運転 事故・遅延情報はありません"
     },
     "身延線": {
       "line": "身延線",
       "section": "富士〜西富士宮",
-      "source": "JR東海",
+      "source": "Yahoo!路線情報",
       "status": "平常運転",
       "reason": "",
       "resume_time": "",
-      "raw_text": "平常運転"
+      "raw_text": "身延線 平常運転 事故・遅延情報はありません"
     },
     "御殿場線": {
       "line": "御殿場線",
       "section": "沼津〜国府津",
-      "source": "JR東海",
+      "source": "Yahoo!路線情報",
       "status": "平常運転",
       "reason": "",
       "resume_time": "",
-      "raw_text": "平常運転"
-    },
-    "伊東線": {
-      "line": "伊東線",
-      "section": "熱海〜伊東",
-      "source": "JR東日本",
-      "status": "取得失敗",
-      "reason": "公式サイトから取得できませんでした",
-      "resume_time": "",
-      "raw_text": ""
+      "raw_text": "御殿場線 平常運転 事故・遅延情報はありません"
     },
     "静岡鉄道 静岡清水線": {
       "line": "静岡鉄道 静岡清水線",
@@ -80,47 +36,29 @@
       "status": "平常運転",
       "reason": "",
       "resume_time": "",
-      "raw_text": "静鉄電車 平常運転"
+      "raw_text": "静鉄電車は通常どおり運行しております。"
     },
     "伊豆箱根鉄道 駿豆線": {
       "line": "伊豆箱根鉄道 駿豆線",
       "section": "三島〜修善寺",
       "source": "伊豆箱根鉄道",
-      "status": "運休",
-      "reason": "駿豆線・大雄山線は平常どおり運行しております。 【駿豆線三島駅8番線改良工事のお知らせ】 2026年9月2日の始発より三島駅8番線の改良工事実施いたします。 内容につきましてはこちらからご確認ください。 大雄山線では2027年1月7日（木）車両の定期検査・整備に伴う車両輸送のため",
+      "status": "平常運転",
+      "reason": "",
       "resume_time": "",
-      "raw_text": "駿豆線・大雄山線は平常どおり運行しております。 【駿豆線三島駅8番線改良工事のお知らせ】 2026年9月2日の始発より三島駅8番線の改良工事実施いたします。 内容につきましてはこちらからご確認ください。 大雄山線では2027年1月7日（木）車両の定期検査・整備に伴う車両輸送のため、一部の列車を運休いたします。 運休列車につきましてこちらからご確認ください。 大雄山線では大晦日から元日にかけての終夜運転を終了することといたしました。 また、電車の運行時間帯に大雄山駅から道了尊までの臨時バスを運行いたします。 詳細につきましてはこちらからご確認ください。 PICK UP 2026年11月12日 第2弾 修善寺まきの×白井まきのコラボ＠ツインズ開催 北総鉄道とコラボした「鉄道むすめ」の「修善寺まきの×白井まきの コラボ＠ツインズ」を開催します。コラボグッズの発売のほか、特製ヘッドマークを掲出した電車を両社で11月20日より運行します。 2026年10月27日 「4つの町をめぐる不思議な観光ガイドブック」開催のお知らせ 11月1日より駿豆線沿線をめぐるリアル謎解きゲームを開催します。専用の旅助"
+      "raw_text": "駿豆線・大雄山線は平常どおり運行しております。"
+    },
+    "伊東線": {
+      "line": "伊東線",
+      "section": "熱海〜伊東",
+      "source": "Yahoo!路線情報",
+      "status": "平常運転",
+      "reason": "",
+      "resume_time": "",
+      "raw_text": "伊東線 平常運転 事故・遅延情報はありません"
     }
   },
-  "sent_hashes": [
-    "d588d316917f57f78de2e0c6726f36bdbf0f32db2848367586ef5a778fa04f61",
-    "e47aeb27fbc653a4b1a1663437164a2d7aa41e9bfc8c43798fb015ec0ad5ad40",
-    "908a31c530919e8c87212c8789112ca288899a84fe814c7d304a3a4793bbb5d2",
-    "37de1138b6ca6eabc4a92e85202a309285ecd1694b5fde72a78a624d7d3e54a5",
-    "25b3cc335d147058261ea30bd6f20ae07c68d698c19360dc40d264e13b8d4212",
-    "5bb39ac578a535d75ee4abda39aeb29850e27128aeaa1e430305955ddba87fe9",
-    "2ddaa1e573cb9b8614cc8e736ad6b8182c351b54bc2c91314664d91fbb96b0ce",
-    "111fa899141fc76d694b3e330f488162714eded78c63a6ca1219c7feefeb547c",
-    "7e45df8cdabac4a868a89fc3e1c2452cc49f553634143fdb865b369b8c9d65db",
-    "a773e5eab075511a4db5d55cd9a5feffbc2211c7c4380528645e7eb7faa9b96b",
-    "de1b60817ac74361e65c4f96669f1c16ed273bdeb7c621bc90e9d6dc927c01b8",
-    "7aa39a86814a61d1eb2f16a749ffb5596d6ae155dfdf80f176c196fbaec44420",
-    "948e4437448f0cbbd749372bac901319ec4b349341cd169b13957c835396dbd8",
-    "91ea733d70ac05f2fee26aafd6b8b628e52c1476394f7cbab8c7097f1611c0ce",
-    "c7107e5da05a9f8f4013e972136c20ea8462262e3ab8f5842ffd0adde2d4e920",
-    "47c6cf0d98d1286747b43fad8d21c37dc3461dce8bc2fb9473fa454cfb8099e0",
-    "4bea0d5e20c139bbb70a4e5dad918391182e9221c543e0a50e80465cc835f8b6",
-    "e28df03a8b8d35cea9920ae88b0493f1f6ea328cff53d2e4b7dbbc5142b79361",
-    "e761cb1988f3fe9f154b38231a99c8841571503fa314eae798693f37070e445a",
-    "99ffcf23ff4230b4590c9e99f93ce5a05834d85ce028f0ae4359f66ac6b4a762",
-    "22eb6b6cbd7d9b9ddbccc30b2862783e06a66fee185b150150117135d6594324",
-    "90fc4a338081219e1a3d4b5912c34e3602ea1978dd478201d01979104cf2a6ab",
-    "e582d0d936584559ff43af6127111435e217bcb61df5e87707e69f248df5d5c7"
-  ],
+  "sent_event_hashes": {},
   "sent_time_signals": [
-    "2026-05-19_morning"
-  ],
-  "sent_time_signals_v2": [
     "2026-08-09_morning",
     "2026-08-11_morning",
     "2026-08-13_morning",
