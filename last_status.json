@@ -15,10 +15,10 @@
       "line": "身延線",
       "section": "富士〜西富士宮",
       "source": "Yahoo!路線情報",
-      "status": "遅延",
-      "reason": "他列車遅延の影響",
+      "status": "平常運転",
+      "reason": "",
       "resume_time": "",
-      "raw_text": "身延線 列車遅延 他列車遅延の影響で、一部列車に遅れが出ています。 すると、登録した路線の運行情報を路線トップに表示したり、メールで受け取ることができます。 身延線"
+      "raw_text": "身延線 平常運転 23:45現在、ほぼ平常通り運転..."
     },
     "御殿場線": {
       "line": "御殿場線",
@@ -59,7 +59,7 @@
   },
   "sent_event_hashes": {
     "身延線": [
-      "19b7e41c3f441357554e504f6df9582854c1b792595db8337ba6c108b82d1946"
+      "cfbb67bfbf90a24cbbfdeea6eb16d617ced10b8c0f6de62504a8c22e8e09c06f"
     ]
   },
   "sent_time_signals": [
