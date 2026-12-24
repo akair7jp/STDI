@@ -141,11 +141,11 @@ class TimeSignalTest(unittest.TestCase):
         )
 
     def test_windows(self):
-        self.assertIsNone(self.slot(6, 49))
-        self.assertEqual(self.slot(6, 50), "2026-12-21_morning")
+        self.assertIsNone(self.slot(6, 57))
+        self.assertEqual(self.slot(6, 58), "2026-12-21_morning")
         self.assertEqual(self.slot(7, 59), "2026-12-21_morning")
         self.assertIsNone(self.slot(8, 0))
-        self.assertEqual(self.slot(17, 50), "2026-12-21_evening")
+        self.assertEqual(self.slot(17, 58), "2026-12-21_evening")
         self.assertEqual(self.slot(18, 59), "2026-12-21_evening")
         self.assertIsNone(self.slot(19, 0))
 
@@ -230,7 +230,7 @@ class MainFlowTest(unittest.TestCase):
         )
         sent = []
         self.run_main(
-            current, sent, datetime(2026, 12, 21, 6, 55, tzinfo=main.TIMEZONE)
+            current, sent, datetime(2026, 12, 21, 6, 58, tzinfo=main.TIMEZONE)
         )
         self.assertEqual(len(sent), 2)
         self.assertIn("定時運行情報", sent[0])

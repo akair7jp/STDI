@@ -26,14 +26,16 @@ HTML を取得しても路線名や状態が含まれていない。そのため
   運転再開・障害解消・再開見込み変更などを路線ごとに通知する。
   取得失敗への変化は通知しない。LINE 送信に失敗した変化は状態を進めず、
   次回実行で再送する。
-- **定時運行情報**: 6:50 と 17:50 (JST) を目標に、6路線すべての状態を
+- **定時運行情報**: 6:58 と 17:58 (JST) を目標に、6路線すべての状態を
   まとめて通知する。GitHub Actions の schedule は遅延・欠落することが
-  あるため、目標時刻から70分以内に実行された場合に1回だけ送る。
+  あるため、目標時刻から62分以内に実行された場合に1回だけ送る。
 
 ## 実行
 
-- GitHub Actions が5分ごと (定時通知の時刻にも明示的に) 実行し、
-  状態ファイル `last_status.json` の変更をリポジトリへコミットし返す。
+- Cloudflare Workers の Cron が5分ごと (毎時03分から5分間隔) に
+  GitHub Actions を起動し、状態ファイル `last_status.json` の変更を
+  リポジトリへコミットし返す。GitHub Actions 自体の schedule は
+  遅延・欠落が多いため、定時通知の起動には使っていない。
 - LINE のチャネルアクセストークンは GitHub Secrets の `LINE_TOKEN` に設定する。
 - ローカル確認: `pip install -r requirements.txt` の後
   `python -m unittest test_main` でテスト、`python main.py` で実行できる
