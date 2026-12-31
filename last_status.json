@@ -15,10 +15,10 @@
       "line": "身延線",
       "section": "富士〜西富士宮",
       "source": "Yahoo!路線情報",
-      "status": "遅延",
-      "reason": "甲斐大島〜身延駅間で発生した動物支障の影響",
+      "status": "平常運転",
+      "reason": "",
       "resume_time": "",
-      "raw_text": "身延線 列車遅延 甲斐大島〜身延駅間で発生した動物支障の影響で、一部列車に遅れが出ています。 すると、登録した路線の運行情報を路線トップに表示したり、メールで受け取ることができます。 身延線"
+      "raw_text": "身延線 平常運転 事故・遅延情報はありません"
     },
     "御殿場線": {
       "line": "御殿場線",
@@ -59,7 +59,7 @@
   },
   "sent_event_hashes": {
     "身延線": [
-      "8cc2ef4b72fb85a2b425066ecac1281dbac39bfa547e36898ec71d9174bec377"
+      "cfbb67bfbf90a24cbbfdeea6eb16d617ced10b8c0f6de62504a8c22e8e09c06f"
     ]
   },
   "sent_time_signals": [
